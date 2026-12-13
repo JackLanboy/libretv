@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+
+# OpenNext / Cloudflare Workers 构建产物
+.open-next/
+.wrangler/
+.dev.vars
+
+.env
+.env*.local
+*.tsbuildinfo
+vitest-results.json
+*.log
+
+# AI 工具产物（本机会话/缓存数据，不入库）
+.mimosa/
+.zcode/
+.codebuddy/
+generated-images/

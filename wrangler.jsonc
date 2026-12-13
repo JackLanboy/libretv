@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "libretv",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-08-04",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  }
+  // PASSWORD 通过 `wrangler secret put PASSWORD` 单独配置（见 DEPLOY-CF-WORKERS.md），
+  // 不要写进 vars —— vars 会以明文保存在仓库与部署配置里。
+}

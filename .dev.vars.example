@@ -1,0 +1,30 @@
+# 本地开发用：复制成 .dev.vars 后填写（.dev.vars 已被 .gitignore 忽略）
+# 线上不要用这个文件——线上用 `npx wrangler secret put PASSWORD` 设置。
+
+PASSWORD=change-me-before-use
+
+# 可选：会话/代理签名密钥，不设则从 PASSWORD 派生
+# PROXY_SECRET=
+
+# 可选：预置点播源（JSON 数组字符串）
+# DEFAULT_SOURCES=[{"name":"示例源","url":"https://example.com/api.php/provide/vod"}]
+
+# 可选：预置直播源（JSON 数组字符串）
+# DEFAULT_LIVE_SOURCES=[{"name":"示例直播源","url":"https://example.com/list.m3u"}]
+
+# 可选：预置数据源订阅地址
+# DEFAULT_SUBSCRIPTIONS=["https://example.com/sources.json"]
+
+# 可选：首页推荐默认值 douban / bangumi / hot-list
+# DEFAULT_RECOMMEND_SOURCE=hot-list
+
+# 可选：搜索调优
+# SEARCH_MAX_PAGES=5
+# SEARCH_SOURCE_TIMEOUT_MS=10000
+
+# 可选：代理上游超时与重试
+# REQUEST_TIMEOUT=8000
+# MAX_RETRIES=1
+
+# 可选：放行内网 IPTV 源（默认拦截）
+# LIVE_ALLOW_PRIVATE=1
